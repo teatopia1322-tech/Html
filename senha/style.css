@@ -128,3 +128,113 @@ section.baixo{
     bottom: 0;
 }
 
+/* =========================================================
+   RESPONSIVO (adicionado) - o código do desktop acima
+   não foi alterado. Tablet <=1024px | Celular <=700px
+   | Celular pequeno <=380px
+   ========================================================= */
+@media (max-width: 1024px){
+    img.direita{
+        display: none;
+    }
+    body{
+        position: relative;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    section.meio{
+        align-items: flex-start;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 180px 24px;
+    }
+    .container{
+        position: relative;
+        top: auto;
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+    }
+    .container input{
+        width: 100%;
+    }
+    button.enviar{
+        width: 100%;
+    }
+    .container a.voltar{
+        display: block;
+        text-align: center;
+        margin-left: 0;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 700px){
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 90px;
+        height: 96px;
+    }
+    img.logo{
+        width: 140px;
+        height: 105px;
+    }
+    section.meio{
+        padding: 120px 16px;
+    }
+    .container{
+        max-width: 480px;
+        padding: 24px 20px;
+    }
+    .container h1{
+        font-size: 28px;
+    }
+    .container h2{
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+    .container h2 p{
+        display: none;
+    }
+    .container span{
+        font-size: 17px;
+    }
+    .container input{
+        height: 44px;
+        font-size: 16px;
+    }
+    button.enviar{
+        height: 52px;
+        font-size: 18px;
+        margin-bottom: 24px;
+    }
+    .container a.voltar{
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 380px){
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 64px;
+        height: 68px;
+    }
+    img.logo{
+        width: 110px;
+        height: 82px;
+    }
+    section.meio{
+        padding: 100px 12px;
+    }
+    .container{
+        padding: 20px 14px;
+    }
+    .container h1{
+        font-size: 24px;
+    }
+}
