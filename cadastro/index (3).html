@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatopia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Parte de cima -->
+    <header>
+        <img class="vermelha" src="../imagens/cad_peca_vermelha_topo_esquerdo.png" alt="peça vermelha">
+        <img class="verde" src="../imagens/cad_peca_verde_topo_direito.png" alt="peça verde">
+        <img class="logo" src="../imagens/logo.png" alt="logo">
+    </header>
+
+    <!-- Parte do meio -->
+    <section class="meio">
+        <div class="container">
+            <form class="texto">
+                <h1>Crie sua conta!</h1>
+                <h2>Cadastre-se para organizar sua rotina.</h2>
+
+                <label for="firstname">Nome</label>
+                <input type="text" name="firstname" id="firstname" placeholder="Seu nome" autocomplete="given-name" required>
+
+    <label for="email">E-mail</label>
+    <input type="email" name="email" id="email" placeholder="seu@email.com" autocomplete="seu@email" required>
+
+     <div class="senhas">
+     <div>
+      <label for="senha">Senha</label>
+     <input type="password" name="senha" id="senha" placeholder="********" autocomplete="new-password" required>
+          </div>
+          <div>
+         <label for="confirmar-senha">Confirmar senha</label>
+      <input type="password" name="confirmar-senha" id="confirmar-senha" placeholder="********" autocomplete="new-password" required>
+                    </div>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" class="entrar">Cadastrar</button>
+                </div>
+
+                <h4>Já tem uma conta? <a class="login" href="../login/index.html">Entrar</a></h4>
+            </form>
+
+            <img class="esquerda" src="../imagens/seta.png" alt="">
+        </div>
+    </section>
+
+    <!-- Parte de baixo -->
+    <section class="baixo">
+        <img class="azul" src="../imagens/cad_peca_azul_base_esquerda.png" alt="peça azul">
+        <img class="amarela" src="../imagens/cad_peca_amarela_base_direita.png" alt="peça amarela">
+    </section>
+</body>
+</html>

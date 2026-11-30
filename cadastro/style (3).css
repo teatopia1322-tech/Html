@@ -1,0 +1,160 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffffff;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+}
+img.vermelha{
+    width: 150px;
+    height: 160px;
+}
+img.verde{
+    width: 150px;
+    height: 160px;
+}
+img.azul{
+    width: 150px;
+    height: 160px;
+}
+img.amarela{
+    width: 150px;
+    height: 160px;
+}
+img.logo{
+    width: 200px;
+    height: 150px;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+section.meio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    width: 600px;
+    max-width: 90%;
+    min-height: 520px;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 3px solid #aca4a4a3;
+    padding: 30px 40px;
+    box-shadow: 0px 0 10px rgba(0, 0, 0, 0.25);
+    top: 150px;
+    position: absolute;
+}
+.container h1{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+.container h2{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #494848;
+}
+.container label{
+    display: block;
+    font-size: 20px;
+    color: #000000;
+}
+.container input{
+    text-align: left;
+    font-size: 15px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    height: 35px;
+    width: 100%;
+    padding: 0 8px;
+    border-radius: 5px;
+    border: 2px solid #aca4a4;
+}
+.senhas{
+    display: flex;
+    gap: 20px;
+}
+.senhas div{
+    flex: 1;
+    min-width: 0;
+}
+div.botoes{
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    gap: 25px;
+    text-align: center;
+}
+button.entrar{
+    width: 100%;
+    height: 53px;
+    background-color: #006eff;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 13px;
+    cursor: pointer;
+}
+.container h4{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 35px;
+}
+.container a.login{
+    text-decoration: none;
+    color: #006eff;
+}
+/* Seta ao lado esquerdo do card, na altura do botão */
+img.esquerda{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    right: calc(100% + 20px);
+    top: 320px;
+}
+section.baixo{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 0;
+}
+
+@media (max-width: 700px){
+    img.esquerda{
+        display: none;
+    }
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 90px;
+        height: 96px;
+    }
+    img.logo{
+        width: 140px;
+        height: 105px;
+    }
+    .container{
+        padding: 24px 20px;
+    }
+    .senhas{
+        flex-direction: column;
+        gap: 0;
+    }
+}
