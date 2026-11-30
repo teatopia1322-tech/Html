@@ -166,3 +166,102 @@ section.baixo{
     position: absolute;
     bottom: 0;
 }
+
+/* =========================================================
+   RESPONSIVO (adicionado) - o código do desktop acima
+   não foi alterado. Tablet <=1024px | Celular <=700px
+   | Celular pequeno <=380px
+   ========================================================= */
+@media (max-width: 1024px){
+    img.esquerda,
+    img.direita{
+        display: none;
+    }
+    img.logo{
+        width: 420px;
+        height: auto;
+        left: 0;
+        margin: 0 auto;
+    }
+    h1{
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 700px){
+    body{
+        position: relative;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 80px;
+        height: 86px;
+    }
+    section.principal{
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+        padding: 110px 24px;
+    }
+    section.principal .container{
+        width: 100%;
+        max-width: 360px;
+    }
+    img.logo{
+        width: 240px;
+        max-width: 80%;
+        height: auto;
+        top: 0;
+        left: 0;
+        margin: 0 auto 8px;
+    }
+    h1{
+        font-size: 2rem;
+        line-height: 1.2;
+        height: auto;
+        top: 0;
+        margin-bottom: 28px;
+    }
+    div.botoes{
+        flex-direction: column;
+        gap: 14px;
+    }
+    div.botoes a{
+        display: block;
+        width: 100%;
+    }
+    button.entrar,
+    button.cadastro{
+        width: 100%;
+        height: 56px;
+        padding: 0 16px;
+        font-size: 20px;
+    }
+    /* como no wireframe: Entrar preenchido, Cadastro com contorno */
+    button.cadastro{
+        background-color: #ffffff;
+        color: #006eff;
+        border: 2px solid #006eff;
+    }
+}
+
+@media (max-width: 380px){
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 60px;
+        height: 64px;
+    }
+    section.principal{
+        padding: 90px 16px;
+    }
+    h1{
+        font-size: 1.7rem;
+    }
+}
