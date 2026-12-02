@@ -151,7 +151,6 @@ img.esquerda{
     position: absolute;
     left: -260px;
     top: 150px;
-      cursor: pointer;
     filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));
     transition: transform 0.2s ease, filter 0.2s ease;
     right: calc(100% + 20px);
