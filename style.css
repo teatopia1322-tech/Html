@@ -58,7 +58,6 @@ img.esquerda{
     position: absolute;
     left: 430px;
     top: 300px;
-      cursor: pointer;
     filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));
     transition: transform 0.2s ease, filter 0.2s ease;
 }
@@ -69,7 +68,6 @@ img.direita{
     position: absolute;
     right: 430px;
     top: 300px;
-       cursor: pointer;
     filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));
     transition: transform 0.2s ease, filter 0.2s ease;
 }
