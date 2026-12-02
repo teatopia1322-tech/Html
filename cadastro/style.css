@@ -1,3 +1,12 @@
+@font-face {
+    font-family: "Teachers";
+    src: url("../fontes/Teachers/Teachers-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes/Lora/Lora-VariableFont_wght.ttf");
+}
 *{
     padding: 0;
     margin: 0;
@@ -61,17 +70,20 @@ section.meio{
     font-size: 35px;
     margin-bottom: 10px;
     color: #000000;
+    font-family: "Teachers";
 }
 .container h2{
     text-align: center;
     font-size: 18px;
     margin-bottom: 20px;
     color: #494848;
+    font-family: "Lora";
 }
 .container label{
     display: block;
     font-size: 20px;
     color: #000000;
+    font-family: "Teachers";
 }
 .container input{
     text-align: left;
@@ -83,6 +95,10 @@ section.meio{
     padding: 0 8px;
     border-radius: 5px;
     border: 2px solid #aca4a4;
+    font-family: "Lora";
+}
+.container  p input::placeholder{
+        font-family: "Lora";
 }
 .senhas{
     display: flex;
@@ -98,6 +114,7 @@ div.botoes{
     align-items: left;
     gap: 25px;
     text-align: center;
+    font-family: "Teachers";
 }
 button.entrar{
     width: 520px;
@@ -111,7 +128,7 @@ button.entrar{
     cursor: pointer;
     padding: 16px 32px;
     font-size: 25px;
-    font-family: "Lora", serif;
+    font-family: "Teachers";
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
     
@@ -138,10 +155,12 @@ button.entrar:active {
     text-align: center;
     font-size: 20px;
     margin-top: 35px;
+    font-family: "Lora";
+
 }
 .container a.login{
     text-decoration: none;
-    color: #006eff;
+    color: #2C5DF3;
 }
 /* Seta ao lado esquerdo do card, na altura do botão */
 img.esquerda{

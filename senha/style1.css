@@ -1,0 +1,298 @@
+@font-face {
+    font-family: "Teachers";
+    src: url("../fontes/Teachers/Teachers-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes/Lora/Lora-VariableFont_wght.ttf");
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffffff;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 0;
+}
+img.vermelha{
+    width: 150px;
+    height: 160px;
+}
+img.verde{
+    width: 150px;
+    height: 160px;
+}
+img.azul{
+    width: 150px;
+    height: 160px;
+    bottom: 0;
+}
+img.amarela{
+    width: 150px;
+    height: 160px;
+    bottom: 0;
+    
+}
+img.logo{
+    width: 200px;
+    height: 150px;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+img.esquerda{
+    visibility: hidden;
+    width: 300px ;
+    height: 300px;
+    position: absolute;
+    right: 550px;
+    top: 100px;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+section.meio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+    width: 600px;
+    height: 450px;
+    background-color: transparent;
+    border-radius: 10px;
+    border: 3px solid #aca4a4a3;
+    padding: 30px 40px;
+    box-shadow: 0px 0 10px rgba(0, 0, 0, 0.25);
+    top: 250px;
+    position: absolute;
+}
+.container h1{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #000000;
+    font-family: "Teachers";
+}
+.container h2{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #000000;
+    font-family: "Lora";
+
+}
+.cor{
+    color: #0040ff;
+}
+.container span{
+    font-size: 20px;
+    color: #000000;
+    margin-bottom: 100px;
+    font-family: "Teachers";
+
+}
+.container input {
+    text-align: left;
+    font-size: 15px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    height: 35px;
+    width: 500px;
+    border-radius: 5px;
+    border: 2px solid #aca4a4;
+    font-family: "Lora";
+
+}
+.container a.esqueci{
+    text-decoration: none;
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-left: 325px;
+    color: #5698FB;
+    font-family: "Lora";
+
+}
+div.botoes{
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    gap: 25px;
+    text-align: center;
+}
+button.entrar{
+    width: 503px;
+    height: 53px;
+    background-color: #006eff;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-top: 13px;
+    padding: 16px 32px;
+    font-size: 25px;
+    font-family: "Teachers";
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+button.entrar:hover{
+     border: 3px solid #006eff;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #006eff;
+      transform: translateY(-4px);
+    box-shadow: 0 8px 0 #1d4ed8, 0 12px 16px rgba(0, 0, 0, 0.25);
+}
+button.entrar:hover + img.esquerda{   
+    visibility: visible;
+     transform: translateY(-6px);
+    filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.3));
+   
+}
+button.entrar:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #1d4ed8;
+}
+.container h4{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 15px;
+    font-family: "Lora";
+
+}
+.container a.cadastro{
+    text-decoration: none;
+    color: #2C5DF3;
+    font-family: "Lora";
+
+}
+
+section.baixo{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 0;
+}
+
+/* =========================================================
+   RESPONSIVO (adicionado) - o código do desktop acima
+   não foi alterado. Tablet <=1024px | Celular <=700px
+   | Celular pequeno <=380px
+   ========================================================= */
+@media (max-width: 1024px){
+    img.esquerda{
+        display: none;
+    }
+    body{
+        position: relative;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    section.meio{
+        align-items: flex-start;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 180px 24px;
+    }
+    .container{
+        position: relative;
+        top: auto;
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+    }
+    .container input{
+        width: 100%;
+    }
+    .container a.esqueci{
+        display: block;
+        text-align: right;
+        margin-left: 0;
+        margin-bottom: 8px;
+    }
+    div.botoes a{
+        display: block;
+        width: 100%;
+    }
+    button.entrar{
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px){
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 90px;
+        height: 96px;
+    }
+    img.logo{
+        width: 140px;
+        height: 105px;
+    }
+    section.meio{
+        padding: 120px 16px;
+    }
+    .container{
+        max-width: 480px;
+        padding: 24px 20px;
+    }
+    .container h1{
+        font-size: 28px;
+    }
+    .container h2{
+        font-size: 16px;
+    }
+    .container span{
+        font-size: 17px;
+    }
+    .container input{
+        height: 44px;
+        font-size: 16px;
+    }
+    button.entrar{
+        height: 52px;
+        padding: 0 16px;
+        font-size: 20px;
+    }
+    .container h4{
+        font-size: 17px;
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 380px){
+    img.vermelha,
+    img.verde,
+    img.azul,
+    img.amarela{
+        width: 64px;
+        height: 68px;
+    }
+    img.logo{
+        width: 110px;
+        height: 82px;
+    }
+    section.meio{
+        padding: 100px 12px;
+    }
+    .container{
+        padding: 20px 14px;
+    }
+    .container h1{
+        font-size: 24px;
+    }
+}
