@@ -42,11 +42,15 @@ img.logo{
     transform: translate(-50%, -50%);
 }
 img.direita{
-    width: 150px ;
-    height: 150px;
+    visibility: hidden;
+    width: 300px ;
+    height: 300px;
     position: absolute;
-    right: 300px;
-    top: 340px;
+    left: 560px;
+    top: 80px;
+    filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));
+    transition: transform 0.2s ease, filter 0.2s ease;
+    right: calc(100% + 20px);
 }
 section.meio{
     display: flex;
@@ -62,7 +66,7 @@ section.meio{
     border: 3px solid #aca4a4a3;
     padding: 30px 40px;
     box-shadow: 0px 0 10px rgba(0, 0, 0, 0.25);
-    top: 150px;
+    top: 200px;
     position: absolute;
 }
 .container h1{
@@ -101,15 +105,40 @@ div.botoes{
     text-align: center;
 }
 button.enviar{
-    width: 503px;
+    width: 520px;
     height: 53px;
     background-color: #006eff;
     color: #ffffff;
     border: 1px solid #ffffff;
     border-radius: 10px;
     font-size: 20px;
-    margin-top: 25px;
+     margin-top: 25px;
     margin-bottom: 40px;
+    cursor: pointer;
+    padding: 16px 32px;
+    font-size: 25px;
+    font-family: "Lora", serif;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    
+}
+button.enviar:hover{
+     border: 3px solid #006eff;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #006eff;
+      transform: translateY(-4px);
+    box-shadow: 0 8px 0 #1d4ed8, 0 12px 16px rgba(0, 0, 0, 0.25);
+}
+button.enviar:hover + img.direita{   
+    visibility: visible;
+     transform: translateY(-6px);
+    filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.3));
+   
+}
+button.enviar:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #1d4ed8;
 }
 .container a{
     text-align: center;
