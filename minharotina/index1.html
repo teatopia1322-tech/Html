@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatopia</title>
+      <link rel="icon" type="image/png" href="../imagens/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="../imagens/favicon.svg" />
+<link rel="shortcut icon" href="../imagens/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="../imagens/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="MyWebSite" />
+<link rel="manifest" href="../imagens/site.webmanifest" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Parte da esquerda -->
+     <div class="menu">
+    <img class="logo" src="../imagens/logo.png" alt="logo">
+    <a href="../minharotina/index.html"><button class="minha_rotina" >
+        <img class="rotina" src="../imagens/minha_rotina.png" alt="Minha Rotina">
+        <span>Minha Rotina</span>
+    </button> </a>
+    <a href="../Suporte/index.html"><button class="recursos_de_apoio" >
+        <img class="recursos" src="../imagens/recursos_apoio.png" alt="Recursos de Apoio">
+        <span class="au">Recursos de Apoio</span>
+    </button> </a>
+     <a href="../Sobre_TEA/index.html"><button class="sobre_tea" >
+        <img class="tea" src="../imagens/mais_sobre_tea.png" alt="Mais sobre TEA">
+        <span>Mais sobre TEA</span>
+    </button> </a>
+    <a href="../Sobre/index.html"><button class="sobre_nos" >
+        <img class="nos" src="../imagens/sobre_nos.svg" alt="Sobre nós">
+        <span>Sobre nós</span>
+    </button> </a>
+     </div>
+     <!-- Conteúdo principal -->
+     <div class="conteudo">
+        <h1>Minha Rotina</h1>
+<input type="radio" name="dia" id="d1" class="dia_radio">
+<input type="radio" name="dia" id="d2" class="dia_radio" checked>
+<input type="radio" name="dia" id="d3" class="dia_radio">
+<input type="radio" name="dia" id="d4" class="dia_radio">
+<input type="radio" name="dia" id="d5" class="dia_radio">
+<input type="radio" name="dia" id="d6" class="dia_radio">
+<input type="radio" name="dia" id="d7" class="dia_radio">
+
+<!-- setas + data -->
+<div class="navegador">
+    <div class="grupo g1">
+        <label for="d1" class="seta_nav">‹</label>
+        <span class="data_atual">Segunda-feira, 10/11/2026</span>
+        <label for="d2" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g2">
+        <label for="d1" class="seta_nav">‹</label>
+        <span class="data_atual">Terça-feira, 11/11/2026</span>
+        <label for="d3" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g3">
+        <label for="d2" class="seta_nav">‹</label>
+        <span class="data_atual">Quarta-feira, 12/11/2026</span>
+        <label for="d4" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g4">
+        <label for="d3" class="seta_nav">‹</label>
+        <span class="data_atual">Quinta-feira, 13/11/2026</span>
+        <label for="d5" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g5">
+        <label for="d4" class="seta_nav">‹</label>
+        <span class="data_atual">Sexta-feira, 14/11/2026</span>
+        <label for="d6" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g6">
+        <label for="d5" class="seta_nav">‹</label>
+        <span class="data_atual">Sábado, 15/11/2026</span>
+        <label for="d7" class="seta_nav">›</label>
+    </div>
+    <div class="grupo g7">
+        <label for="d6" class="seta_nav">‹</label>
+        <span class="data_atual">Domingo, 16/11/2026</span>
+        <label for="d7" class="seta_nav">›</label>
+    </div>
+</div>
+
+<!-- abas dos dias -->
+<div class="abas">
+    <label for="d1" class="aba a1">Seg 10/11</label>
+    <label for="d2" class="aba a2">Ter 11/11</label>
+    <label for="d3" class="aba a3">Qua 12/11</label>
+    <label for="d4" class="aba a4">Qui 13/11</label>
+    <label for="d5" class="aba a5">Sex 14/11</label>
+    <label for="d6" class="aba a6">Sáb 15/11</label>
+    <label for="d7" class="aba a7">Dom 16/11</label>
+</div>
+        <h2>Atividades do dia</h2>
+        <!-- Parte adicionar atividade -->
+         <div class="atividade_card">
+              <input type="checkbox" id="excluir08" class="excluir_check">
+
+    <label for="excluir08" class="excluir_botao">
+        <img src="../imagens/lixeira.svg" alt="Excluir">
+    </label>
+         <details class="sanfona" open>
+            <summary class="sanfona_button">
+                <span>08:00 - Café da manhã  <p class="atividade_concluida">
+                Atividade concluída!
+            </p></span>
+                <img class="seta" src="../imagens/rotina_seta_baixo.svg" alt="Seta">
+            </summary>
+            <div class="sanfona_conteudo">
+                <label class="item_check">
+                    <input type="checkbox">
+                    Comer
+                </label>
+                <label class="item_check">
+                    <input type="checkbox">
+                    Escovar os dentes
+                </label>
+                <label class="item_check">
+                    <input type="checkbox">
+                    Arrumar a mesa
+                </label>
+            </div>
+            </details>
+         </div>
+         <div class="atividade_card">
+                   <input type="checkbox" id="excluir10" class="excluir_check">
+
+    <label for="excluir10" class="excluir_botao">
+        <img src="../imagens/lixeira.svg" alt="Excluir">
+    </label>
+             <details class="sanfona" open>
+            <summary class="sanfona_button">
+                <span>10:00 - Ler um livro  <p class="atividade_concluida">
+                Atividade concluída!
+            </p></span>
+                    <img class="seta" src="../imagens/rotina_seta_baixo.svg" alt="Seta">
+            </summary>
+            <div class="sanfona_conteudo">
+                <label class="item_check">
+                    <input type="checkbox">
+                    Ler a Bíblia
+                </label> 
+                <label class="item_check">
+                    <input type="checkbox">
+                    Ler por 30 minutos
+                </label> 
+                     </div>
+             </details>
+         </div>
+          <div class="atividade_card">
+              <input type="checkbox" id="excluir08" class="excluir_check">
+
+    <label for="excluir08" class="excluir_botao">
+        <img src="../imagens/lixeira.svg" alt="Excluir">
+    </label>
+         <details class="sanfona" open>
+            <summary class="sanfona_button">
+                <span>12:00 - Almoço  <p class="atividade_concluida">
+                Atividade concluída!
+            </p></span>
+                <img class="seta" src="../imagens/rotina_seta_baixo.svg" alt="Seta">
+            </summary>
+            <div class="sanfona_conteudo">
+                <label class="item_check">
+                    <input type="checkbox">
+                    Comer
+                </label>
+                <label class="item_check">
+                    <input type="checkbox">
+                    Por os talheres na pia
+                </label>
+                <label class="item_check">
+                    <input type="checkbox">
+                    Lavar a louça
+                </label>
+            </div>
+            </details>
+         </div>
+            <button type="button" class="adicionar_atividade" popovertarget="janela_atividade">
+                <img src="../imagens/simbolo_mais.svg" alt="plus">
+            Adicionar atividade
+        </button>
+        </div>
+        </div>
+    <!-- Janela de nova atividade (sem JavaScript) -->
+    <div id="janela_atividade" popover>
+        <div action="adicionar.html" method="get" target="_blank">
+            <h2>Nova atividade</h2>
+            <label>Horário
+                <input type="time" name="hora" required>
+            </label>
+            <label>Atividade
+                <input type="text" name="titulo" placeholder="Digite a atividade" >
+            </label>
+            <label>Itens (um por linha)
+                <textarea name="itens" rows="4"></textarea>
+            </label>
+            <div class="botoes">
+                <button type="button" class="botao_cancelar" popovertarget="janela_atividade" popovertargetaction="hide">Cancelar</button>
+                <button type="submit" class="botao_adicionar">Adicionar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- imagens a direita -->
+     <div class="imagens">
+        <img class="quebra_vermelho" src="../imagens/rotina_peça.svg" alt="vermelha">
+                                <img class="quebra_azul" src="../imagens/rotina_peça_azul.png" alt="azul">
+                <img class="quebra_amarelo" src="../imagens/rotina_peça.svg" alt="amarela">
+        <img class="quebra_verde" src="../imagens/rotina_peça_verde.png" alt="verde">
+
+     </div>
+
+
+    
+</body>
+</html>
