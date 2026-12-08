@@ -1,0 +1,301 @@
+@font-face {
+    font-family: "Teachers";
+    src: url("../fontes/Teachers/Teachers-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes/Lora/Lora-VariableFont_wght.ttf");
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.logo{
+    width: 75%;
+    height: auto;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+button.minha_rotina{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+}
+button.minha_rotina img{
+       width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.recursos_de_apoio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+button.recursos_de_apoio img{
+  width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.sobre_tea{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+button.sobre_tea img{
+ width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.sobre_nos{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #56b9fe;
+    color: #ffffff;
+    font-family: "Lora";
+    border: none;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin-top: 230px;
+    margin-bottom: 100px;
+    transform: translateY(-25);
+}
+button.sobre_nos img{
+    width: 30px;
+    height: 28px;
+    object-fit: contain;
+        filter: invert(1);
+}
+body{
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+.menu button{
+    margin-bottom: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.menu{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #ffffff;
+    border-right: 5px solid #aca4a4a3;
+    min-height: 100vh;
+    width: 300px;
+    box-sizing: border-box;
+    align-items: center;
+    padding: 10px;
+    gap: 30px;
+}
+.conteudo h1{
+    font-family: "Teachers";
+    color: #000;
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    margin-left: 70px;
+}
+.conteudo h2{
+    font-family: "Teachers";
+    color: #000;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-left: 70px;
+    margin-top: -25px;
+}
+.caixa-opcoes {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-left: 70px;
+}
+.opcao {
+    width: 700px;
+    padding: 18px;
+    box-sizing: border-box;
+
+    border: 2px solid #ddd;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+         box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+
+}
+
+.opcao img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.texto-opcao {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.texto-opcao h3 {
+    margin: 0;
+    font-size: 23px;
+    font-family: "Teachers";
+}
+
+.texto-opcao h4 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: normal;
+    color: #000000;
+    font-family: "Lora";
+}
+.nos{
+         filter: brightness(0) saturate(100%) invert(70%) sepia(40%) saturate(1000%) hue-rotate(160deg);
+}
+.missao{
+        filter: brightness(0) saturate(100%) invert(48%) sepia(90%) saturate(500%) hue-rotate(95deg);
+}
+.valores{
+     filter: brightness(0) saturate(100%)
+    invert(19%) sepia(91%) saturate(5000%)
+    hue-rotate(345deg) brightness(95%);
+}
+.ajuda{
+        filter: brightness(0) saturate(100%) invert(79%) sepia(94%) saturate(1000%) hue-rotate(2deg);
+
+}
+.mitos{
+     filter: brightness(0) saturate(100%) invert(30%) sepia(80%) saturate(2000%) hue-rotate(245deg);
+}
+.vermelha{
+    position: absolute;
+    top: -3px;
+    right: 0;
+    width: 200px;
+    height: 200px;
+}
+.amarelo{
+    position: absolute;
+    top: 155px;
+    right: 10px;
+    width: 250px;
+    height: 250px;
+    transform: scaleY(-1)  scaleX(-1);
+    filter: brightness(0) saturate(100%) invert(79%) sepia(94%) saturate(1000%) hue-rotate(2deg);
+
+}
+.azul{
+    position: absolute;
+    top: 380px;
+    right: 0;
+    width: 150px;
+    height: 200px;
+}
+.verde{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+}
+.opcao-rede {
+    width: 700px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+}
+
+.redes{
+    margin-top: -7px;
+    font-size: 23px;
+    text-align: center;
+    color: #000000;
+    font-family: "Teachers";
+}
+
+.icones-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.icones-redes img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    cursor: pointer;
+
+    transition: transform 0.3s;
+}
+
+.icones-redes img:hover {
+    transform: scale(1.1);
+}

@@ -1,0 +1,166 @@
+** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* PÁGINA */
+body {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* IMAGEM DE FUNDO */
+.pagina {
+    width: 100%;
+    height: 100vh;
+    bottom: -9px;
+    left: -9px;
+    top: -9px;
+
+    background-image: url("../imagens/excluir_fundo.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+/* SOMBRA DO FUNDO */
+.overlay {
+    position: absolute;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.28);
+
+    z-index: 1;
+}
+
+/* CAIXA BRANCA */
+.modal {
+    width: 600px;
+    height: 500px;
+
+    background-color: #ffffff;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ÍCONE DE ALERTA */
+.icone-alerta {
+    width: 150px;
+    height: 150px;
+
+    background-color: #ffdddd;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 18px;
+}
+
+.icone-alerta svg {
+    width: 100px;
+    height: 100px;
+}
+
+/* TÍTULO */
+.modal h2 {
+    font-size: 40px;
+    color: #000000;
+    font-family: "Teachers";
+
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* TEXTO */
+.modal p {
+    font-size: 26px;
+    color: #000000;
+    font-family: "Lora";
+    margin-top: 10px;
+}
+
+/* ÁREA DOS BOTÕES */
+.botoes {
+    width: 500px;
+    display: flex;
+    gap: 10px;
+
+    margin-top: 38px;
+}
+
+/* BOTÃO CANCELAR */
+.btn-cancelar {
+    width: 50%;
+    height: 55px;
+
+    background-color: white;
+
+    border: 1.5px solid #315cff;
+    border-radius: 9px;
+
+    color: #315cff;
+    font-size: 25px;
+    font-family: "Lora";
+    cursor: pointer;
+}
+
+/* BOTÃO SIM */
+.btn-sim {
+    width: 50%;
+    height: 55px;
+    display: flex;
+    background-color: #e92d2d;
+    gap: 30px;
+    align-items: center;
+    padding-top: 5px;
+    border: none;
+    border-radius: 9px;
+
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    font-family: "Lora";
+}
+
+/* LIXEIRA */
+.lixeira {
+    margin-right: 12px;
+    font-size: 18px;
+}
+.lixo{
+        filter: invert(1);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        margin-top: -5px;
+        margin-left: 30px;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.btn-cancelar:hover {
+    background-color: #f2f5ff;
+}
+
+.btn-sim:hover {
+    background-color: #cc2020;
+}

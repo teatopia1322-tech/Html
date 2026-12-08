@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="imagens/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="imagens/favicon.svg" />
+<link rel="shortcut icon" href="imagens/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="imagens/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="MyWebSite" />
+<link rel="manifest" href="imagens/site.webmanifest" />
+    <link rel="stylesheet" href="style.css">
+    <title>Teatopia</title>
+</head>
+<body>
+
+    <!-- Fundo da página -->
+    <main class="pagina">
+        <!-- Sombra sobre o fundo -->
+        <div class="overlay"></div>
+
+        <!-- Caixa de confirmação -->
+        <div class="modal">
+
+            <!-- Ícone de alerta -->
+            <div class="icone-alerta">
+                <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 5 L44 40 H4 Z"
+                        fill="none"
+                        stroke="#ed3838"
+                        stroke-width="3"
+                        stroke-linejoin="round"/>
+                    <path d="M24 16 V27"
+                        stroke="#ed3838"
+                        stroke-width="3.5"
+                        stroke-linecap="round"/>
+                    <circle cx="24" cy="33" r="1.8" fill="#ed3838"/>
+                </svg>
+            </div>
+
+            <!-- Título -->
+            <h2>Remover sua conta?</h2>
+
+            <!-- Mensagem -->
+            <p>Quer mesmo remover sua conta?</p>
+
+            <!-- Botões -->
+            <div class="botoes">
+
+                <a href="../Suporte/index.html"><button class="btn-cancelar">
+                    Cancelar
+                </button>
+
+                <a href="../index.html"><button class="btn-sim">
+                    <span class="lixeira"><img class="lixo" src="../imagens/lixeira.svg">
+                  </span></button></a>
+                Sim
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>

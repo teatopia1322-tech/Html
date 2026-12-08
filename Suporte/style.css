@@ -1,0 +1,317 @@
+@font-face {
+    font-family: "Teachers";
+    src: url("../fontes/Teachers/Teachers-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: "Lora";
+    src: url("../fontes/Lora/Lora-VariableFont_wght.ttf");
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.logo{
+    width: 75%;
+    height: auto;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+button.minha_rotina{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+}
+button.minha_rotina img{
+       width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.recursos_de_apoio{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #56b9fe;
+    color: #ffffff;
+    font-family: "Lora";
+    border: none;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+button.recursos_de_apoio img{
+ width: 30px;
+    height: 28px;
+    object-fit: contain;
+    filter: invert(1);
+}
+button.sobre_tea{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+button.sobre_tea img{
+    width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.sobre_nos{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin-top: 230px;
+    margin-bottom: 100px;
+    transform: translateY(-25);
+}
+button.sobre_nos img{
+    width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+body{
+    display: flex;
+    justify-content: left;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+.menu button{
+    margin-bottom: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.menu{
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: #ffffff;
+    border-right: 5px solid #aca4a4a3;
+    min-height: 100vh;
+    width: 300px;
+    box-sizing: border-box;
+    align-items: center;
+    padding: 10px;
+    gap: 30px;
+}
+.conteudo h1{
+    font-family: "Teachers";
+    color: #000;
+    font-size: 70px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    margin-left: 70px;
+}
+.conteudo h2{
+    font-family: "Teachers";
+    color: #000;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    margin-left: 100px;
+    margin-top: 90px;
+}
+.conteudo{
+    overflow-y:auto ;
+    overflow-x: hidden;
+    width: 1300px;
+    height: 100vh;
+    box-sizing: border-box;
+}
+.caixa-sons {
+    width: 800px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-left: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-sons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titulo-sons img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: brightness(0) saturate(100%) invert(48%) sepia(90%) saturate(500%) hue-rotate(95deg);
+    margin-top: -10px;
+}
+
+.titulo-sons h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.controles-sons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ativar-sons,
+.volume-sons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.botao-ativar {
+    width: 38px;
+    height: 21px;
+    background-color: #16d65c;
+    border-radius: 20px;
+    padding: 2px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.bolinha {
+    width: 17px;
+    height: 17px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.barra-volume {
+    width: 100px;
+    height: 7px;
+    background-color: #ddd;
+    border-radius: 10px;
+}
+
+.volume-preenchido {
+    width: 70%;
+    height: 100%;
+    background-color: #56b9fe;
+    border-radius: 10px;
+}
+.caixa-conta {
+    width: 800px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    margin-left: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 50px;
+}
+
+.titulo-conta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.titulo-conta img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+     filter: brightness(0) saturate(100%)
+    invert(19%) sepia(91%) saturate(5000%)
+    hue-rotate(345deg) brightness(95%);
+    margin-top: -10px;
+}
+
+.titulo-conta h2 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.sair-conta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+     filter: brightness(0) saturate(100%)
+    invert(19%) sepia(91%) saturate(5000%)
+    hue-rotate(345deg) brightness(95%);
+    cursor: pointer;
+}
+.conteudo span{
+    font-family: "Lora";
+    font-size: 18px;
+}
+
+.sair-conta img {
+    width: 20px;
+    height: 20px;
+     filter: brightness(0) saturate(100%)
+    invert(19%) sepia(91%) saturate(5000%)
+    hue-rotate(345deg) brightness(95%);
+}
+.super{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.infe{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
