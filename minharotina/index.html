@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="../imagens/apple-touch-icon.png" />
 <meta name="apple-mobile-web-app-title" content="MyWebSite" />
 <link rel="manifest" href="../imagens/site.webmanifest" />
-<link rel="stylesheet" href="style(1).css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Parte da esquerda -->
@@ -149,12 +149,31 @@
                      </div>
              </details>
          </div>
-            <a href="adicionar.html" class="adicionar_atividade">
+            <button type="button" class="adicionar_atividade" popovertarget="janela_atividade">
                 <img src="../imagens/simbolo_mais.svg" alt="plus">
             Adicionar atividade
-        </a>
+        </button>
         </div>
         </div>
+    <div id="janela_atividade" popover>
+        <div action="adicionar.html" method="get" target="_blank">
+            <h2>Nova atividade</h2>
+            <label>Horário
+                <input type="time" name="hora" required>
+            </label>
+            <label>Atividade
+                <input type="text" name="titulo" placeholder="Digite a atividade" >
+            </label>
+            <label>Itens (um por linha)
+                <textarea name="itens" rows="4"></textarea>
+            </label>
+            <div class="botoes">
+                <button type="button" class="botao_cancelar" popovertarget="janela_atividade" popovertargetaction="hide">Cancelar</button>
+               <a href :"index1.html" ><button type="submit" class="botao_adicionar">Adicionar</button></a>
+            </div>
+        </div>
+    </div>
+
     <!-- imagens a direita -->
      <div class="imagens">
         <img class="quebra_vermelho" src="../imagens/rotina_peça.svg" alt="vermelha">
