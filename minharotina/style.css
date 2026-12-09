@@ -1034,7 +1034,7 @@ button.adicionar_atividade {
 /* ---- botão no meio da tela (celular) ---- */
 @media (max-width: 700px){
     .adicionar_atividade{
-        left: 350px;
+        left:50%;
         right: auto;
         transform: translateX(-50%);
         bottom: 88px;
