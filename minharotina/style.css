@@ -1054,17 +1054,22 @@ button.adicionar_atividade {
         margin-left:87px;
     }
 }
-button.adicionar_atividade{
+
+/* Corrige botão "Adicionar atividade" no celular */
+@media (max-width: 700px){
+    button.adicionar_atividade{
         left: 50%;
         right: auto;
         margin-left: 0;
         transform: translateX(-50%);
         padding: 0;
+        font-size: 0;
         justify-content: center;
     }
     button.adicionar_atividade img{
         margin: 0;
     }
+}
 
 /* ---- título, data e peças em telas menores que o desktop grande ---- */
 @media (min-width: 701px) and (max-width: 1200px){
