@@ -638,3 +638,357 @@ button.adicionar_atividade {
     background: #f52a20;
     color: white;
 }
+
+/* =========================================================
+   RESPONSIVO (adicionado) - o código acima não foi alterado.
+   Tablet <=1024px | Celular <=700px (menu vira barra inferior)
+   ========================================================= */
+@media (max-width: 1024px){
+    .conteudo{
+        width: auto;
+        flex: 1;
+        min-width: 0;
+    }
+    .atividade_card{
+        width: auto;
+        max-width: calc(100% - 140px);
+    }
+    .adicionar_atividade{
+        width: calc(100% - 140px);
+    }
+}
+
+@media (max-width: 700px){
+    body{
+        display: block;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    /* menu lateral vira barra inferior com 4 ícones */
+    .menu{
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        z-index: 100;
+        width: 100%;
+        min-height: 0;
+        height: 72px;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        border-right: none;
+        border-top: 3px solid #aca4a4a3;
+        padding: 6px 10px;
+        gap: 0;
+        overflow: visible;
+    }
+    .menu .logo{
+        display: none;
+    }
+    .menu a{
+        display: block;
+    }
+    .menu a button{
+        width: 54px;
+        height: 54px;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        border-radius: 50%;
+        border-color: transparent;
+        transform: none;
+    }
+    .menu a button span{
+        display: none;
+    }
+    .menu a button img{
+        width: 30px;
+        height: 28px;
+    }
+    .conteudo{
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: visible;
+        position: relative;
+        z-index: 1;
+        padding: 0 16px 120px;
+    }
+    .conteudo h1{
+        font-size: 34px;
+        margin: 24px 0 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px){
+    .navegador{
+        position: static;
+        display: flex;
+        justify-content: center;
+        margin: 0 0 12px;
+    }
+    .data_atual{
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+    .seta_nav{
+        padding: 6px 14px;
+        font-size: 20px;
+    }
+    .abas{
+        margin-left: 0;
+        width: 100%;
+        gap: 4px;
+    }
+    .aba{
+        padding: 8px 2px;
+        font-size: 11px;
+        white-space: normal;
+    }
+    .conteudo h2{
+        font-size: 22px;
+        margin: 16px 0 12px;
+    }
+    .atividade_card{
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+    .excluir_botao{
+        right: 44px;
+        top: 14px;
+    }
+    .sanfona_button{
+        font-size: 18px;
+    }
+    .sanfona_conteudo{
+        font-size: 15px;
+    }
+    /* botão vermelho "+" flutuante como no protótipo */
+    .adicionar_atividade{
+        position: fixed;
+        width: 56px;
+        height: 56px;
+        margin-left: 0;
+        right: 16px;
+        bottom: 88px;
+        padding: 0;
+        border-radius: 50%;
+        font-size: 0;
+        z-index: 90;
+    }
+    .adicionar_atividade img{
+        width: 26px;
+        height: 26px;
+        margin-right: 0;
+    }
+    #janela_atividade{
+        max-width: calc(100vw - 32px);
+    }
+    .janela_atividade{
+        width: 100%;
+    }
+    /* peças de quebra-cabeça menores, atrás do conteúdo */
+    .imagens img{
+        pointer-events: none;
+        z-index: 0;
+    }
+    .quebra_vermelho{
+        top: -30px;
+        right: auto;
+        left: -30px;
+        width: 110px;
+        height: 110px;
+    }
+    .quebra_verde{
+        top: -20px;
+        bottom: auto;
+        right: -20px;
+        width: 100px;
+        height: 100px;
+    }
+    .quebra_azul{
+        top: auto;
+        bottom: 80px;
+        left: 50px;
+        right: auto;
+        width: 90px;
+        height: 90px;
+    }
+    .quebra_amarelo{
+        bottom: 70px;
+        left: auto;
+        right: 80px;
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* ---- ajustes das peças de quebra-cabeça (mobile) ---- */
+@media (max-width: 700px){
+    .conteudo h1{
+        font-size: 28px;
+        padding: 0 52px;
+    }
+}
+
+@media (max-width: 700px){
+    /* os arquivos das peças têm fundo branco: multiply faz o branco sumir */
+    .imagens img{
+        mix-blend-mode: multiply;
+        z-index: 0;
+    }
+    .quebra_vermelho{
+        top: -22px;
+        left: -22px;
+        width: 90px;
+        height: 90px;
+    }
+    .quebra_verde{
+        top: -16px;
+        right: -16px;
+        width: 80px;
+        height: 80px;
+    }
+    .quebra_azul{
+        bottom: 84px;
+        left: 14px;
+        width: 70px;
+        height: 70px;
+    }
+    .quebra_amarelo{
+        bottom: 84px;
+        right: 84px;
+        width: 70px;
+        height: 70px;
+    }
+}
+
+/* ---- janela "Adicionar atividade" no meio da tela (mobile) ---- */
+@media (max-width: 700px){
+    #janela_atividade{
+        position: fixed;
+        inset: 0;
+        margin: auto;
+        width: calc(100vw - 32px);
+        max-width: 440px;
+        height: fit-content;
+        max-height: calc(100dvh - 48px);
+        overflow-y: auto;
+        padding: 26px 22px 22px;
+        border: none;
+        border-radius: 24px;
+        background: #ffffff;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        font-family: "Teachers";
+    }
+    #janela_atividade::backdrop{
+        background: rgba(0, 0, 0, 0.5);
+    }
+    #janela_atividade h2{
+        text-align: center;
+        font-size: 28px;
+        margin: 0 0 18px;
+    }
+    #janela_atividade label{
+        font-size: 18px;
+        margin-bottom: 16px;
+    }
+    #janela_atividade input,
+    #janela_atividade textarea{
+        width: 100%;
+        margin-top: 6px;
+        padding: 12px 14px;
+        font-size: 16px;
+        border: 2px solid #aca4a4;
+        border-radius: 14px;
+        font-family: "Lora";
+        resize: none;
+    }
+    #janela_atividade textarea{
+        min-height: 110px;
+    }
+    #janela_atividade .botoes{
+        gap: 12px;
+        margin-top: 4px;
+    }
+    #janela_atividade .botoes a,
+    #janela_atividade .botoes > button{
+        flex: 1;
+        display: block;
+    }
+    #janela_atividade .botoes button{
+        width: 100%;
+        height: 50px;
+        padding: 0 12px;
+        font-size: 18px;
+        border-radius: 14px;
+    }
+}
+
+/* ---- janela "Adicionar atividade" no meio da tela (desktop) ---- */
+@media (min-width: 701px){
+    #janela_atividade{
+        position: fixed;
+        inset: 0;
+        margin: auto;
+        width: 480px;
+        max-width: calc(100vw - 48px);
+        height: fit-content;
+        max-height: calc(100dvh - 48px);
+        overflow-y: auto;
+        padding: 30px 28px 26px;
+        border: none;
+        border-radius: 24px;
+        background: #ffffff;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+        font-family: "Teachers";
+    }
+    #janela_atividade::backdrop{
+        background: rgba(0, 0, 0, 0.5);
+    }
+    #janela_atividade h2{
+        text-align: center;
+        font-size: 32px;
+        margin: 0 0 20px;
+    }
+    #janela_atividade label{
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    #janela_atividade input,
+    #janela_atividade textarea{
+        width: 100%;
+        margin-top: 6px;
+        padding: 12px 14px;
+        font-size: 16px;
+        border: 2px solid #aca4a4;
+        border-radius: 14px;
+        font-family: "Lora";
+        resize: none;
+    }
+    #janela_atividade textarea{
+        min-height: 120px;
+    }
+    #janela_atividade .botoes{
+        gap: 12px;
+        margin-top: 6px;
+    }
+    #janela_atividade .botoes a,
+    #janela_atividade .botoes > button{
+        flex: 1;
+        display: block;
+    }
+    #janela_atividade .botoes button{
+        width: 100%;
+        height: 52px;
+        padding: 0 12px;
+        font-size: 18px;
+        border-radius: 14px;
+    }
+}
