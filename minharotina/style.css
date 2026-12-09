@@ -54,7 +54,7 @@ button.recursos_de_apoio{
     border: 2px solid #000000;
     border-radius: 30px;
     padding: 8px 18px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
     cursor: pointer;
     height: 35px;
@@ -990,5 +990,121 @@ button.adicionar_atividade {
         padding: 0 12px;
         font-size: 18px;
         border-radius: 14px;
+    }
+}
+
+/* =========================================================
+   AJUSTES MINHA ROTINA (adicionado) - botão "Adicionar atividade"
+   centralizado, maior e arredondado + correções de layout
+   ========================================================= */
+
+/* ---- botão no meio da tela (desktop e tablet) ---- */
+@media (min-width: 701px){
+    .adicionar_atividade{
+        position: fixed;
+        left: calc(300px + (100vw - 300px) / 2);
+        transform: translateX(-50%);
+        margin-left: 0;
+        bottom: 32px;
+        width: min(520px, calc(100vw - 300px - 48px));
+        height: 58px;
+        font-size: 24px;
+        border-radius: 999px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+        z-index: 5;
+    }
+    .adicionar_atividade img{
+        width: 26px;
+        height: 26px;
+    }
+    .conteudo{
+        padding-bottom: 120px;
+    }
+    /* texto do menu sem quebrar linha ("Recursos de Apoio") */
+    .menu a button{
+        gap: 12px;
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+    .menu a button span{
+        white-space: nowrap;
+    }
+}
+
+/* ---- botão no meio da tela (celular) ---- */
+@media (max-width: 700px){
+    .adicionar_atividade{
+        left: 350px;
+        right: auto;
+        transform: translateX(-50%);
+        bottom: 88px;
+        width: 70px;
+        height: 70px;
+        padding: 0 24px;
+        border-radius: 50%;
+        font-size: 20px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+        color:transparent;
+        text-align:center;
+    }
+    .adicionar_atividade img{
+        width: 24px;
+        height: 24px;
+        margin-left: 70px;
+    }
+}
+
+/* ---- título, data e peças em telas menores que o desktop grande ---- */
+@media (min-width: 701px) and (max-width: 1200px){
+    .conteudo h1{
+        font-size: 54px;
+    }
+}
+@media (min-width: 701px) and (max-width: 1024px){
+    .navegador{
+        position: static;
+        margin: 0 0 14px 70px;
+    }
+    .conteudo h1{
+        margin-bottom: 12px;
+    }
+}
+@media (min-width: 701px) and (max-width: 1500px){
+    /* peças atrás dos cartões, juntas no canto inferior direito */
+    .conteudo{
+        position: relative;
+        z-index: 1;
+    }
+    .imagens img{
+        mix-blend-mode: multiply;
+        z-index: 0;
+        pointer-events: none;
+    }
+    .quebra_vermelho{
+        top: auto;
+        bottom: 150px;
+        right: 90px;
+        width: 150px;
+        height: 150px;
+    }
+    .quebra_azul{
+        top: auto;
+        bottom: 110px;
+        right: -30px;
+        width: 130px;
+        height: 130px;
+    }
+    .quebra_amarelo{
+        bottom: -10px;
+        left: auto;
+        right: 130px;
+        width: 150px;
+        height: 150px;
+    }
+    .quebra_verde{
+        bottom: -10px;
+        right: 0;
+        width: 130px;
+        height: 130px;
     }
 }
