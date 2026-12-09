@@ -299,3 +299,185 @@ body{
 .icones-redes img:hover {
     transform: scale(1.1);
 }
+/* =========================================================
+   RESPONSIVO (adicionado) - o código acima não foi alterado.
+   Tablet <=1024px | Celular <=700px (menu vira barra inferior)
+   ========================================================= */
+@media (max-width: 1024px){
+    .conteudo{
+        width: auto;
+        flex: 1;
+        min-width: 0;
+    }
+    .caixa-opcoes{
+        width: auto;
+        margin-right: 70px;
+    }
+    .opcao,
+    .opcao-rede{
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px){
+    body{
+        display: block;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    /* menu lateral vira barra inferior com 4 ícones */
+    .menu{
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        z-index: 100;
+        width: 100%;
+        min-height: 0;
+        height: 72px;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        border-right: none;
+        border-top: 3px solid #aca4a4a3;
+        padding: 6px 10px;
+        gap: 0;
+        overflow: visible;
+    }
+    .menu .logo{
+        display: none;
+    }
+    .menu a{
+        display: block;
+    }
+    .menu a button{
+        width: 54px;
+        height: 54px;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        border-radius: 50%;
+        border-color: transparent;
+        transform: none;
+    }
+    .menu a button span{
+        display: none;
+    }
+    .menu a button img{
+        width: 30px;
+        height: 28px;
+    }
+    .conteudo{
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: visible;
+        position: relative;
+        z-index: 1;
+        padding: 0 16px 120px;
+    }
+    .conteudo h1{
+        font-size: 34px;
+        margin: 24px 0 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px){
+    .conteudo h2{
+        margin: 0 0 16px;
+        font-size: 14px;
+        text-align: center;
+    }
+    .caixa-opcoes{
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .opcao,
+    .opcao-rede{
+        width: 100%;
+    }
+    .opcao{
+        flex-direction: column;
+        text-align: center;
+    }
+    .texto-opcao{
+        align-items: center;
+    }
+    .texto-opcao h3{
+        font-size: 20px;
+    }
+    .texto-opcao h4{
+        font-size: 15px;
+    }
+    .imagenstea img{
+        pointer-events: none;
+        z-index: 0;
+    }
+    .imagenstea .vermelha{
+        top: 0;
+        left: 0;
+        right: auto;
+        width: 90px;
+        height: 90px;
+    }
+    .imagenstea .verde{
+        top: 0;
+        bottom: auto;
+        right: 0;
+        width: 80px;
+        height: 80px;
+    }
+    .imagenstea .amarelo{
+        top: auto;
+        bottom: 72px;
+        right: 0;
+        width: 110px;
+        height: 110px;
+    }
+    .imagenstea .azul{
+        top: auto;
+        bottom: 72px;
+        left: 0;
+        right: auto;
+        width: 70px;
+        height: 90px;
+    }
+}
+
+/* ---- ajustes das peças de quebra-cabeça (mobile) ---- */
+@media (max-width: 700px){
+    .conteudo h1{
+        font-size: 28px;
+        padding: 0 52px;
+    }
+}
+
+@media (max-width: 700px){
+    .imagenstea img{
+        mix-blend-mode: multiply;
+        z-index: -1;
+    }
+    .imagenstea .vermelha{
+        width: 64px;
+        height: 64px;
+    }
+    .imagenstea .verde{
+        width: 60px;
+        height: 60px;
+    }
+    .imagenstea .amarelo{
+        bottom: 72px;
+        width: 80px;
+        height: 80px;
+    }
+    .imagenstea .azul{
+        bottom: 72px;
+        width: 48px;
+        height: 64px;
+    }
+}
