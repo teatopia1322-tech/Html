@@ -315,3 +315,145 @@ body{
     bottom: 0;
     right: 0;
 }
+/* =========================================================
+   RESPONSIVO (adicionado) - o código acima não foi alterado.
+   Tablet <=1024px | Celular <=700px (menu vira barra inferior)
+   ========================================================= */
+@media (max-width: 1024px){
+    .conteudo{
+        width: auto;
+        flex: 1;
+        min-width: 0;
+    }
+    .caixa-sons,
+    .caixa-conta{
+        width: auto;
+        margin-right: 70px;
+    }
+}
+
+@media (max-width: 700px){
+    body{
+        display: block;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+    }
+    /* menu lateral vira barra inferior com 4 ícones */
+    .menu{
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        z-index: 100;
+        width: 100%;
+        min-height: 0;
+        height: 72px;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        border-right: none;
+        border-top: 3px solid #aca4a4a3;
+        padding: 6px 10px;
+        gap: 0;
+        overflow: visible;
+    }
+    .menu .logo{
+        display: none;
+    }
+    .menu a{
+        display: block;
+    }
+    .menu a button{
+        width: 54px;
+        height: 54px;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        border-radius: 50%;
+        border-color: transparent;
+        transform: none;
+    }
+    .menu a button span{
+        display: none;
+    }
+    .menu a button img{
+        width: 30px;
+        height: 28px;
+    }
+    .conteudo{
+        width: 100%;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow: visible;
+        position: relative;
+        z-index: 1;
+        padding: 0 16px 120px;
+    }
+    .conteudo h1{
+        font-size: 34px;
+        margin: 24px 0 12px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px){
+    .conteudo h2{
+        margin: 0;
+    }
+    .caixa-sons,
+    .caixa-conta{
+        width: 100%;
+        margin: 24px 0 0;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .controles-sons{
+        width: 100%;
+    }
+    .sair-conta{
+        width: 100%;
+        justify-content: center;
+    }
+    .super{
+        width: 110px;
+        height: auto;
+        pointer-events: none;
+        z-index: 0;
+    }
+    .infe{
+        bottom: 72px;
+        width: 150px;
+        height: auto;
+        pointer-events: none;
+        z-index: 0;
+    }
+}
+
+/* ---- ajustes das peças de quebra-cabeça (mobile) ---- */
+@media (max-width: 700px){
+    .conteudo h1{
+        font-size: 28px;
+        padding: 0 52px;
+    }
+}
+
+@media (max-width: 700px){
+    .super,
+    .infe{
+        mix-blend-mode: multiply;
+        z-index: -1;
+        width: 84px;
+        height: auto;
+    }
+    .super{
+        top: 0;
+        right: 0;
+    }
+    .infe{
+        bottom: 72px;
+        right: 0;
+    }
+}
