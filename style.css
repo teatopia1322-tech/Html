@@ -242,8 +242,8 @@ section.baixo{
     }
     /* como no wireframe: Entrar preenchido, Cadastro com contorno */
     button.cadastro{
-        background-color: #ffffff;
-        color: #006eff;
+        background-color: ##006eff;
+        color: #ffffff;
         border: 2px solid #006eff;
     }
 }
