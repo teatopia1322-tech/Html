@@ -267,7 +267,6 @@ a {
         gap: 8px;
     }
     .btn-sim::after{
-        content: "Sim";
         font-size: 20px;
         color: #ffffff;
     }
