@@ -1033,7 +1033,7 @@ button.adicionar_atividade {
 
 /* ---- botão no meio da tela (celular) ---- */
 @media (max-width: 700px){
-    button.adicionar_atividade{
+    .adicionar_atividade{
         margin-left:-370px;
         left:50%;
         right: auto;
@@ -1052,6 +1052,22 @@ button.adicionar_atividade {
         width: 24px;
         height: 24px;
         margin-left:87px;
+    }
+}
+
+/* Corrige botão "Adicionar atividade" no celular */
+@media (max-width: 700px){
+    button.adicionar_atividade{
+        left: 50%;
+        right: auto;
+        margin-left: 0;
+        transform: translateX(-50%);
+        padding: 0;
+        font-size: 0;
+        justify-content: center;
+    }
+    button.adicionar_atividade img{
+        margin: 0;
     }
 }
 
