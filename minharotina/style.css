@@ -19,61 +19,12 @@
     margin-top: 20px;
 }
 button.minha_rotina{
-    display: flex;
+     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
     background-color: #56b9fe;
     color: #ffffff;
-    font-family: "Lora";
-    border: none;
-    border-radius: 30px;
-    padding: 8px 18px;
-    font-size: 20px;
-    font-weight: bold;
-    cursor: pointer;
-    height: 35px;
-    width: 250px;
-    margin: 0 auto;
-     text-decoration: none;
-}
-button.minha_rotina img{
-    width: 30px;
-    height: 28px;
-    object-fit: contain;
-    filter: invert(1);
-}
-button.recursos_de_apoio{
-     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    background-color: #ffffff;
-    color: #000000;
-    font-family: "Lora";
-    border: 2px solid #000000;
-    border-radius: 30px;
-    padding: 8px 18px;
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-    height: 35px;
-    width: 250px;
-    margin: 0 auto;
-     text-decoration: none;
-}
-button.recursos_de_apoio img{
-    width: 30px;
-    height: 28px;
-    object-fit: contain;
-}
-button.sobre_tea{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    background-color: #ffffff;
-    color: #000000;
     font-family: "Lora";
     border: 2px solid #000000;
     border-radius: 30px;
@@ -88,8 +39,55 @@ button.sobre_tea{
 a{
     text-decoration: none;
 }
+button.minha_rotina img{
+      width: 30px;
+    height: 28px;
+    object-fit: contain;
+    filter: invert(1);;
+}
+button.recursos_de_apoio{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
+button.recursos_de_apoio img{
+  width: 30px;
+    height: 28px;
+    object-fit: contain;
+}
+button.sobre_tea{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Lora";
+    border: 2px solid #000000;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    height: 35px;
+    width: 250px;
+    margin: 0 auto;
+}
 button.sobre_tea img{
-    width: 30px;
+  width: 30px;
     height: 28px;
     object-fit: contain;
 }
@@ -112,7 +110,6 @@ button.sobre_nos{
     margin-top: 230px;
     margin-bottom: 100px;
     transform: translateY(-25);
-     text-decoration: none;
 }
 button.sobre_nos img{
     width: 30px;
@@ -141,7 +138,7 @@ body{
     background-color: #ffffff;
     border-right: 5px solid #aca4a4a3;
     min-height: 100vh;
-    width: 300px;
+    width: 400px;
     box-sizing: border-box;
     align-items: center;
     padding: 10px;
@@ -450,9 +447,9 @@ body{
 /* PEÇA VERMELHA */
 .quebra_vermelho {
     top: 180px;
-    right: 222px;
-   width: 290px;
-    height: 290px;
+    right: 270px;
+   width: 390px;
+    height: 390px;
     filter: brightness(0) saturate(100%)
     invert(19%) sepia(91%) saturate(5000%)
     hue-rotate(345deg) brightness(95%);
@@ -464,18 +461,19 @@ body{
     right: -10px ;
     object-fit: contain;
     padding-right: 0;
-    width: 220px;
-    height: 220px;
+    width: 320px;
+    height: 320px;
+    z-index:-1
 }
 
 /* PEÇA AMARELA */
 .quebra_amarelo {
     position: fixed;
     bottom: -20px;
-    left: 980px;
+    left: 1050px;
 
-    width: 290px;
-    height: 290px;
+    width: 390px;
+    height: 390px;
 
     filter: brightness(0) saturate(100%) invert(79%) sepia(94%) saturate(1000%) hue-rotate(2deg);
 
@@ -486,8 +484,8 @@ body{
 .quebra_verde {
     bottom: -10px;
     right: 0;
-    width: 220px;
-    height: 220px;
+    width: 320px;
+    height: 320px;
 }
 .conteudo{
     overflow-y:auto ;
@@ -508,7 +506,7 @@ body{
 .grupo { display: none; align-items: center; gap: 10px; }
 .seta_nav {
     cursor: pointer;
-    padding: 10px 20px;
+    padding: 10px 10px;
     font-size: 24px;
     font-weight: bold;
     border-radius: 8px;
@@ -529,7 +527,7 @@ body{
 
 .abas {
     display: flex;
-    gap: 10px;
+    gap: 20px;
     margin-bottom: 20px;
     margin-left: 70px;
     width: calc(100% - 140px);
@@ -546,7 +544,7 @@ body{
     transition: background .2s, color .2s;
 }
 
-/* mostra só o grupo de setas do dia selecionado */
+
 #d1:checked ~ .navegador .g1,
 #d2:checked ~ .navegador .g2,
 #d3:checked ~ .navegador .g3,
@@ -555,7 +553,6 @@ body{
 #d6:checked ~ .navegador .g6,
 #d7:checked ~ .navegador .g7 { display: flex; }
 
-/* pinta de azul a aba do dia selecionado */
 #d1:checked ~ .abas .a1,
 #d2:checked ~ .abas .a2,
 #d3:checked ~ .abas .a3,
@@ -578,6 +575,7 @@ body{
 
 button.adicionar_atividade {
     border: none;
+    margin-left: -370px;
 }
 .janela_atividade {
     width: 360px;
@@ -638,7 +636,9 @@ button.adicionar_atividade {
     background: #f52a20;
     color: white;
 }
-
+::-webkit-scrollbar {
+  display: none;
+}
 /* =========================================================
    RESPONSIVO (adicionado) - o código acima não foi alterado.
    Tablet <=1024px | Celular <=700px (menu vira barra inferior)
@@ -1083,7 +1083,7 @@ button.adicionar_atividade {
     .quebra_vermelho{
         top: auto;
         bottom: 150px;
-        right: 90px;
+        right: -100px;
         width: 150px;
         height: 150px;
     }
@@ -1096,8 +1096,8 @@ button.adicionar_atividade {
     }
     .quebra_amarelo{
         bottom: -10px;
-        left: auto;
-        right: 130px;
+        left: 1000px;
+        right: 80px;
         width: 150px;
         height: 150px;
     }

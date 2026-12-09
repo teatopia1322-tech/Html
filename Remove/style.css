@@ -110,7 +110,7 @@ body {
 
 /* BOTÃO CANCELAR */
 .btn-cancelar {
-    width: 50%;
+    width: 250px;
     height: 55px;
 
     background-color: white;
@@ -126,26 +126,30 @@ body {
 
 /* BOTÃO SIM */
 .btn-sim {
-    width: 50%;
+    width: 250px;
     height: 55px;
     display: flex;
     background-color: #e92d2d;
-    gap: 30px;
+    gap: 50px;
     align-items: center;
     padding-top: 5px;
     border: none;
     border-radius: 9px;
 
     color: white;
-    font-size: 27px;
+    font-size: 25px;
     cursor: pointer;
     font-family: "Lora";
+}
+a {
+  text-decoration: none;
 }
 
 /* LIXEIRA */
 .lixeira {
     margin-right: 12px;
     font-size: 18px;
+    display: flex;
 }
 .lixo{
         filter: invert(1);
@@ -153,7 +157,7 @@ body {
         height: 40px;
         display: flex;
         margin-top: -5px;
-        margin-left: 30px;
+        margin-left: 10px;
 }
 
 /* EFEITO AO PASSAR O MOUSE */

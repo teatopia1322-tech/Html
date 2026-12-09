@@ -45,7 +45,7 @@ button.minha_rotina img{
     object-fit: contain;
 }
 button.recursos_de_apoio{
-     display: flex;
+    display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
@@ -55,7 +55,7 @@ button.recursos_de_apoio{
     border: none;
     border-radius: 30px;
     padding: 8px 18px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
     cursor: pointer;
     height: 35px;
@@ -63,13 +63,14 @@ button.recursos_de_apoio{
     margin: 0 auto;
 }
 button.recursos_de_apoio img{
- width: 30px;
+     width: 30px;
     height: 28px;
     object-fit: contain;
     filter: invert(1);
+  
 }
 button.sobre_tea{
-    display: flex;
+   display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
@@ -87,7 +88,7 @@ button.sobre_tea{
     margin: 0 auto;
 }
 button.sobre_tea img{
-    width: 30px;
+ width: 30px;
     height: 28px;
     object-fit: contain;
 }
